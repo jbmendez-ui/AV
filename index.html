@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio · Descubre lugares, vive experiencias | AVORA</title>
+  <!-- Bootstrap 5.3 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Estilos personalizados AVORA -->
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+  
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-avora sticky-top" aria-label="Navegación principal de AVORA">
+      <div class="container">
+        <a class="navbar-brand d-flex flex-column" href="index.html">
+          <span class="brand-logo">AVORA</span>
+          <span class="brand-subtitle d-none d-sm-block">Lifestyle · Places · Experiences</span>
+        </a>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#avoraNavbar" aria-controls="avoraNavbar" aria-expanded="false" aria-label="Alternar navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="avoraNavbar">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="explore.html">Explore</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="experiences.html">Experiences</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="collections.html">Collections</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="search.html">Search</a>
+            </li>
+          </ul>
+          <div class="d-flex align-items-center gap-2">
+            <a href="search.html" class="nav-icon-btn" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Buscar lugares y filtros" aria-label="Buscar">
+              <i class="bi bi-search fs-5"></i>
+            </a>
+            <a href="saved-places.html" class="nav-icon-btn" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Mis lugares favoritos" aria-label="Favoritos">
+              <i class="bi bi-heart fs-5"></i>
+              <span class="fav-badge js-fav-count">3</span>
+            </a>
+            <button type="button"
+                    class="nav-icon-btn"
+                    tabindex="0"
+                    data-bs-toggle="popover"
+                    data-bs-placement="bottom"
+                    title="Curaduría AVORA"
+                    data-bs-content="Explora espacios verificados por su diseño, hospitalidad y propuesta gastronómica. Guarda tus favoritos sin necesidad de registro."
+                    aria-label="Información de cuenta">
+              <i class="bi bi-person fs-5"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    
+  <!-- Hero Principal -->
+  <section class="hero-section" style="background-image: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=85');">
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content py-5">
+        <span class="badge rounded-pill px-3 py-2 mb-3" style="background-color: rgba(246, 241, 235, 0.16); border: 1px solid rgba(255,255,255,0.28); letter-spacing: 0.12em;">
+          CURADURÍA LIFESTYLE & HOSPITALIDAD
+        </span>
+        <h1 class="mb-3">Descubre lugares,<br>vive experiencias</h1>
+        <p class="lead text-light opacity-90 mb-4">
+          Restaurantes de autor, hoteles boutique, catas de vino y espacios de diseño reunidos en un solo sitio para disfrutar tu tiempo libre.
+        </p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="explore.html" class="btn btn-avora-light" data-bs-toggle="tooltip" title="Explorar las 4 categorías principales">
+            Explorar ahora <i class="bi bi-arrow-right ms-2"></i>
+          </a>
+          <button type="button"
+                  class="btn btn-outline-light rounded-pill px-4"
+                  tabindex="0"
+                  data-bs-toggle="popover"
+                  data-bs-placement="bottom"
+                  title="¿Cómo funciona AVORA?"
+                  data-bs-content="1. Explora por categoría o colección.<br>2. Filtra por presupuesto o ubicación.<br>3. Guarda tus lugares favoritos con un clic.">
+            <i class="bi bi-compass me-2"></i>Guía rápida
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Lugares Destacados -->
+  <section class="py-5 mt-3">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-end mb-4">
+        <div>
+          <span class="category-pill">Selección del editor</span>
+          <h2 class="display-6 mb-0">Lugares destacados</h2>
+          <div class="section-header-line mb-0"></div>
+        </div>
+        <a href="search.html" class="btn btn-avora-outline btn-sm mt-3 mt-md-0" data-bs-toggle="tooltip" title="Ver catálogo completo y aplicar filtros">
+          Ver todos <i class="bi bi-arrow-right ms-1"></i>
+        </a>
+      </div>
+      <div class="row g-4" id="featured-places-grid"></div>
+    </div>
+  </section>
+
+  <!-- Sección Colecciones Especiales -->
+  <section class="py-5" style="background-color: var(--avora-surface-alt);">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-end mb-4">
+        <div>
+          <span class="category-pill">Inspiración temática</span>
+          <h2 class="display-6 mb-0">Colecciones especiales</h2>
+          <div class="section-header-line mb-0"></div>
+        </div>
+        <a href="collections.html" class="btn btn-avora-dark btn-sm mt-3 mt-md-0">
+          Explorar colecciones <i class="bi bi-grid ms-1"></i>
+        </a>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <a href="collections.html#wine-edit" class="editorial-tile" data-bs-toggle="tooltip" title="Catas, viñedos y maridajes">
+            <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80" alt="The Wine Edit">
+            <div class="editorial-tile-overlay">
+              <span class="small text-uppercase opacity-75">Colección</span>
+              <h3>The Wine Edit</h3>
+              <span class="small">Descubre más <i class="bi bi-arrow-right ms-1"></i></span>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <a href="collections.html#after-hours" class="editorial-tile" data-bs-toggle="tooltip" title="Bares especiales y rooftops">
+            <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80" alt="After Hours">
+            <div class="editorial-tile-overlay">
+              <span class="small text-uppercase opacity-75">Colección</span>
+              <h3>After Hours</h3>
+              <span class="small">Descubre más <i class="bi bi-arrow-right ms-1"></i></span>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <a href="collections.html#coffee-culture" class="editorial-tile" data-bs-toggle="tooltip" title="Cafeterías de especialidad">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="Coffee Culture">
+            <div class="editorial-tile-overlay">
+              <span class="small text-uppercase opacity-75">Colección</span>
+              <h3>Coffee Culture</h3>
+              <span class="small">Descubre más <i class="bi bi-arrow-right ms-1"></i></span>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <a href="collections.html#weekend-escape" class="editorial-tile" data-bs-toggle="tooltip" title="Hoteles y escapadas">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80" alt="Weekend Escape">
+            <div class="editorial-tile-overlay">
+              <span class="small text-uppercase opacity-75">Colección</span>
+              <h3>Weekend Escape</h3>
+              <span class="small">Descubre más <i class="bi bi-arrow-right ms-1"></i></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Banner de Experiencias -->
+  <section class="py-5 mt-2">
+    <div class="container">
+      <div class="p-4 p-md-5 rounded-4 border" style="background-color: var(--avora-surface); border-color: var(--avora-border) !important;">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <span class="category-pill">Más allá de visitar un lugar</span>
+            <h2 class="display-6 mt-1 mb-3">Experiencias diseñadas para conectar</h2>
+            <p class="text-muted mb-4">
+              Desde talleres de mixología botánica y recorridos arquitectónicos hasta catas privadas de vino y escapadas de fin de semana.
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="experiences.html" class="btn btn-avora-dark">Ver experiencias</a>
+              <a href="saved-places.html" class="btn btn-avora-outline">Consultar mis favoritos</a>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=80" alt="Experiencias AVORA" class="img-fluid rounded-4 shadow-sm">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  
+  <footer class="footer-avora">
+    <div class="container">
+      <div class="row gy-4 justify-content-between">
+        <div class="col-lg-4">
+          <div class="brand-logo mb-1">AVORA</div>
+          <p class="brand-subtitle mb-3">Lifestyle · Places · Experiences</p>
+          <p class="small text-secondary">
+            Plataforma editorial diseñada para descubrir restaurantes de autor, cafés de especialidad, hoteles boutique y experiencias memorables en un solo lugar.
+          </p>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h6 class="text-white text-uppercase small letter-spacing-1 mb-3">Explorar</h6>
+          <ul class="list-unstyled small d-grid gap-2">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="explore.html">Explore</a></li>
+            <li><a href="experiences.html">Experiences</a></li>
+            <li><a href="collections.html">Collections</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h6 class="text-white text-uppercase small letter-spacing-1 mb-3">Herramientas</h6>
+          <ul class="list-unstyled small d-grid gap-2">
+            <li><a href="search.html">Buscador y Filtros</a></li>
+            <li><a href="saved-places.html">Mis Favoritos</a></li>
+            <li><a href="place-details.html?id=le-jardin">Detalle Destacado</a></li>
+          </ul>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <h6 class="text-white text-uppercase small letter-spacing-1 mb-3">Proyecto Académico EBC</h6>
+          <p class="small text-secondary mb-2">
+            Desarrollado conforme a la maqueta funcional de 7 vistas de AVORA con Bootstrap 5, Popovers y Tooltips interactivos.
+          </p>
+          <span class="badge bg-dark border border-secondary text-light fw-normal">HTML5 · CSS3 · Bootstrap 5.3</span>
+        </div>
+      </div>
+      <hr class="border-secondary my-4 opacity-25">
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center small text-secondary">
+        <span>© 2026 AVORA · Todos los derechos reservados.</span>
+        <span>Identidad visual: Beige, Blanco, Negro & Tonos Café</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 Bundle JS (incluye Popper para Tooltips y Popovers) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+  
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const grid = document.getElementById("featured-places-grid");
+      const featured = AVORA_DATA.filter(p => p.featured);
+      grid.innerHTML = featured.map(createPlaceCardHTML).join("");
+      initBootstrapInteractive();
+    });
+  </script>
+
+</body>
+</html>
